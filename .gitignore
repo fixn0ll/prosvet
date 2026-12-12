@@ -1,0 +1,11 @@
+.dub/
+bin/*.exe
+bin/*.dll
+bin/*.pdb
+bin/models/
+bin/runtime/
+bin/config.json
+dist/
+*.obj
+*.res
+!assets/app.res

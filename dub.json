@@ -1,0 +1,31 @@
+{
+    "name": "prosvet",
+    "description": "Prosvet — Local on-screen OCR translator with in-place overlay for Windows",
+    "targetType": "executable",
+    "targetPath": "bin",
+    "libs-windows": [
+        "user32",
+        "gdi32",
+        "gdiplus",
+        "shell32",
+        "comctl32",
+        "advapi32",
+        "comdlg32",
+        "ole32",
+        "winhttp",
+        "dwmapi"
+    ],
+    "buildTypes": {
+        "debug": {
+            "buildOptions": ["debugMode", "debugInfo"],
+            "lflags-windows": ["/SUBSYSTEM:WINDOWS", "/ENTRY:wmainCRTStartup", "assets/app.res"]
+        },
+        "release": {
+            "buildOptions": ["releaseMode", "optimize", "inline"],
+            "lflags-windows": ["/SUBSYSTEM:WINDOWS", "/ENTRY:wmainCRTStartup", "assets/app.res"]
+        },
+        "unittest": {
+            "buildOptions": ["unittests", "debugMode", "debugInfo"]
+        }
+    }
+}
